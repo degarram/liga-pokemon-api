@@ -14,7 +14,7 @@ public class PokemonService {
 
     private final PokemonRepository pokemonRepository;
 
-    public List<Pokemon> listar() {
+    public List<Pokemon> listAll() {
         return pokemonRepository.findAll();
     }
 
