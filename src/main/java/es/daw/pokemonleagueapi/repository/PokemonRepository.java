@@ -1,10 +1,10 @@
-package es.daw.ligapokemonapi.repository;
+package es.daw.pokemonleagueapi.repository;
 
-import es.daw.ligapokemonapi.entity.Pokemon;
+import es.daw.pokemonleagueapi.entity.Pokemon;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;
 
 public interface PokemonRepository extends JpaRepository<Pokemon, Long> {
-    List<Pokemon> findByEntrenadorId(Long entrenadorId);
+    List<Pokemon> findByTrainerId(Long trainerId);
 }

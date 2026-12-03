@@ -1,9 +1,9 @@
-package es.daw.ligapokemonapi.controller;
+package es.daw.pokemonleagueapi.controller;
 
-import es.daw.ligapokemonapi.dto.PokemonResponse;
-import es.daw.ligapokemonapi.entity.Pokemon;
-import es.daw.ligapokemonapi.mapper.PokemonMapper;
-import es.daw.ligapokemonapi.service.PokemonService;
+import es.daw.pokemonleagueapi.dto.PokemonResponse;
+import es.daw.pokemonleagueapi.entity.Pokemon;
+import es.daw.pokemonleagueapi.mapper.PokemonMapper;
+import es.daw.pokemonleagueapi.service.PokemonService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -23,16 +23,16 @@ public class PokemonRestController {
     private final PokemonMapper pokemonMapper;
 
     @GetMapping
-    public ResponseEntity<List<PokemonResponse>> listar() {
-        List<PokemonResponse> respuesta = new ArrayList<>();
+    public ResponseEntity<List<PokemonResponse>> listAll() {
+        List<PokemonResponse> response = new ArrayList<>();
         for (Pokemon pokemon : pokemonService.listAll()) {
-            respuesta.add(pokemonMapper.toDto(pokemon));
+            response.add(pokemonMapper.toDto(pokemon));
         }
-        return ResponseEntity.ok(respuesta);
+        return ResponseEntity.ok(response);
     }
 
     @GetMapping("/{id}")
-    public ResponseEntity<PokemonResponse> buscar(@PathVariable Long id) {
+    public ResponseEntity<PokemonResponse> findById(@PathVariable Long id) {
         return ResponseEntity.ok(pokemonMapper.toDto(pokemonService.findById(id)));
     }
 }

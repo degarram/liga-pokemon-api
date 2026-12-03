@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>es.daw</groupId>
-    <artifactId>liga-pokemon-api</artifactId>
+    <artifactId>pokemon-league-api</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>liga-pokemon-api</name>
-    <description>liga-pokemon-api</description>
+    <name>pokemon-league-api</name>
+    <description>pokemon-league-api</description>
     <url/>
     <licenses>
         <license/>
