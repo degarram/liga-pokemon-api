@@ -33,6 +33,6 @@ public class PokemonRestController {
 
     @GetMapping("/{id}")
     public ResponseEntity<PokemonResponse> buscar(@PathVariable Long id) {
-        return ResponseEntity.ok(pokemonMapper.toDto(pokemonService.buscarPorId(id)));
+        return ResponseEntity.ok(pokemonMapper.toDto(pokemonService.findById(id)));
     }
 }
