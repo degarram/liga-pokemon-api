@@ -1,12 +1,12 @@
 package es.daw.pokemonleagueapi.controller;
 
-import es.daw.pokemonleagueapi.dto.TrainerResponse;
 import es.daw.pokemonleagueapi.dto.PokemonResponse;
+import es.daw.pokemonleagueapi.dto.TrainerResponse;
 import es.daw.pokemonleagueapi.entity.Trainer;
-import es.daw.pokemonleagueapi.mapper.TrainerMapper;
 import es.daw.pokemonleagueapi.mapper.PokemonMapper;
-import es.daw.pokemonleagueapi.service.TrainerService;
+import es.daw.pokemonleagueapi.mapper.TrainerMapper;
 import es.daw.pokemonleagueapi.service.PokemonService;
+import es.daw.pokemonleagueapi.service.TrainerService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;

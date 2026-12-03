@@ -2,8 +2,8 @@ package es.daw.pokemonleagueapi.service;
 
 import es.daw.pokemonleagueapi.entity.Pokemon;
 import es.daw.pokemonleagueapi.exception.ResourceNotFoundException;
-import es.daw.pokemonleagueapi.repository.TrainerRepository;
 import es.daw.pokemonleagueapi.repository.PokemonRepository;
+import es.daw.pokemonleagueapi.repository.TrainerRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
@@ -26,7 +26,7 @@ public class PokemonService {
     }
 
     public List<Pokemon> findByTrainerId(Long trainerId) {
-        if(!entrenadorService.existsById(trainerId)) {
+        if (!entrenadorService.existsById(trainerId)) {
             throw new ResourceNotFoundException("Trainer not found with id: " + trainerId);
         }
         return pokemonRepository.findByTrainerId(trainerId);
